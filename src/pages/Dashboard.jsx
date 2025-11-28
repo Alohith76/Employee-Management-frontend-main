@@ -15,25 +15,26 @@ export default function Dashboard() {
 
   return (
     <div className="dashboard-grid">
-      <header className="header">🚘 Welcome to RentEase Dashboard</header>
+      <header className="header"> Welcome to Employee Management System Dashboard</header>
       <aside className="sidebar">
         <h3>Menu</h3>
         <ul>
-          <li>Car Inventory</li>
-          <li>Bookings</li>
-          <li>Customers</li>
-          <li>Payments</li>
-          <li>Reports</li>
+          <li>Total Employees</li>
+          <li>Departments</li>
+          <li>Today’s Attendance</li>
+          <li>Leave Requests</li>
+          <li>Salary Overview</li>
+          <li>Recent Activities</li>
         </ul>
       </aside>
       <main className="content">
         <h2>Hello, {username}</h2>
         <p>Manage your rental cars and customers easily.</p>
         <div className="cards">
-          <div className="card">🚗 Available Cars: 42</div>
-          <div className="card">📅 Active Bookings: 18</div>
+          <div className="card">Employee Report: 42</div>
+          <div className="card">Attendance Report: 18</div>
           <div className="card">🧑‍🤝‍🧑 Registered Users: 120</div>
-          <div className="card">💰 Revenue: ₹5.8L</div>
+          <div className="card">💰 Salary Report: ₹5.8L</div>
         </div>
       </main>
     </div>

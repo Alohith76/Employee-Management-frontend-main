@@ -11,7 +11,7 @@ export default function Navbar() {
 
   return (
     <nav className="navbar">
-      <h1>🚗 KL RentEase</h1>
+      <h1>Employee Management System</h1>
       <ul>
         {!isLoggedIn && (
           <>

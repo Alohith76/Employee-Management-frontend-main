@@ -22,7 +22,7 @@ export default function Login() {
   return (
     <div className="auth-container car-theme">
       <div className="auth-box">
-        <h2>Car Rental Login</h2>
+        <h2>Employee Management System Login</h2>
         <form onSubmit={handleLogin}>
           <input type="text" placeholder="Username" required
                  onChange={(e) => setForm({ ...form, username: e.target.value })} />
